@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment" android:icon="@drawable/ic_home_pixel"
+        android:title="Trang Chủ" />
+
+    <item
+        android:id="@+id/learningFragment" android:icon="@drawable/ic_learn_pixel"
+        android:title="Học Tập" />
+
+    <item
+        android:id="@+id/chatFragment" android:icon="@drawable/ic_chat_pixel"
+        android:title="Chat AI" />
+
+    <item
+        android:id="@+id/farmFragment" android:icon="@drawable/ic_farm_pixel"
+        android:title="Nông Trại" />
+
+    <item
+        android:id="@+id/shopFragment" android:icon="@drawable/ic_shop_pixel"
+        android:title="Cửa Hàng" />
+
+</menu>

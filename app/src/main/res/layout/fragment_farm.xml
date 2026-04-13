@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_farm_grass">
+
+    <include android:id="@+id/headerFarm" layout="@layout/layout_user_header" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/btnOpenInventory"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerFarm">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="12dp"
+            android:src="@drawable/ic_inventory" />
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/ivPlayer"
+        android:layout_width="70dp"
+        android:layout_height="90dp"
+        android:src="@drawable/ic_player_pixel"
+        app:layout_constraintBottom_toTopOf="@+id/guidelineBottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerFarm" />
+
+    <LinearLayout
+        android:id="@+id/leftBarn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/guidelineBottom"
+        app:layout_constraintEnd_toStartOf="@id/ivPlayer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerFarm">
+
+        <include android:id="@+id/plotSheep" layout="@layout/layout_animal_plot" />
+        <include android:id="@+id/plotChicken" layout="@layout/layout_animal_plot" android:layout_marginTop="10dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rightBarn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/guidelineBottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivPlayer"
+        app:layout_constraintTop_toBottomOf="@id/headerFarm">
+
+        <include android:id="@+id/plotCow" layout="@layout/layout_animal_plot" />
+        <include android:id="@+id/plotPig" layout="@layout/layout_animal_plot" android:layout_marginTop="10dp" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.65" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvFlowerSlots"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guidelineBottom" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

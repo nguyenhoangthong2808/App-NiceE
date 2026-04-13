@@ -1,0 +1,22 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <ImageView
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@drawable/ic_robot_pixel" />
+
+    <TextView
+        android:id="@+id/tvMessageLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="60dp"
+        android:background="@drawable/bg_chat_left"
+        android:padding="12dp"
+        android:text="Chào bạn! Hôm nay bạn muốn học từ vựng chủ đề gì?"
+        android:textColor="#212121" />
+</LinearLayout>

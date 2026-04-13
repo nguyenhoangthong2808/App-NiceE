@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "543304665589",
+    "project_id": "nicee-8df55",
+    "storage_bucket": "nicee-8df55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543304665589:android:d594a272dab50ab9eef8bc",
+        "android_client_info": {
+          "package_name": "com.yourname.nicee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBJHnt_Sd4B2f-Q8Ws0neQrj28EPEAP48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

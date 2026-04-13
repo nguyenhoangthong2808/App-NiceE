@@ -1,0 +1,58 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.yourname.nicee.presentation.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+
+    <fragment
+        android:id="@+id/farmFragment"
+        android:name="com.yourname.nicee.presentation.farm.FarmFragment"
+        tools:layout="@layout/fragment_farm" >
+        <action
+            android:id="@+id/action_farmFragment_to_inventoryFragment"
+            app:destination="@id/inventoryFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/learningFragment"
+        android:name="com.yourname.nicee.presentation.learning.LearningFragment"
+        tools:layout="@layout/fragment_learning" />
+
+
+    <fragment
+        android:id="@+id/addflashcardFragment"
+        android:name="com.yourname.nicee.presentation.learning.AddFlashcardFragment"
+        tools:layout="@layout/fragment_add_flashcard" />
+
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.yourname.nicee.presentation.profile.ProfileFragment"
+        tools:layout="@layout/fragment_profile" />
+
+
+    <fragment
+        android:id="@+id/inventoryFragment"
+        android:name="com.yourname.nicee.presentation.inventory.InventoryFragment"
+        tools:layout="@layout/fragment_inventory" />
+
+    <!-- Cửa Hàng -->
+    <fragment
+        android:id="@+id/shopFragment"
+        android:name="com.yourname.nicee.presentation.shop.ShopFragment"
+        tools:layout="@layout/fragment_shop" />
+
+    <!-- Chat AI -->
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.yourname.nicee.presentation.chat.ChatFragment"
+        tools:layout="@layout/fragment_chat" />
+</navigation>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="135dp"
+    android:layout_height="135dp">
+
+    <GridLayout
+        android:id="@+id/groupAnimals"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:columnCount="2"
+        android:rowCount="2">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animal1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="-12dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animal2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="-12dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animal3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="-12dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animal4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="-12dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+    </GridLayout>
+</FrameLayout>

@@ -1,0 +1,118 @@
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F8E9">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <!-- 1. Header Chỉ số -->
+        <include
+            android:id="@+id/headerHome"
+            layout="@layout/layout_user_header"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- 2. Section Chào mừng -->
+        <LinearLayout
+            android:id="@+id/llWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="20dp"
+            app:layout_constraintTop_toBottomOf="@id/headerHome">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/ic_robot_pixel" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Chào mừng, Nicee!"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#33691E" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hôm nay chúng ta sẽ học gì nào?"
+                    android:textColor="#689F38" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 3. Section Hướng dẫn (Dưới dạng Nhiệm vụ tân thủ) -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cvTutorial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:layout_constraintTop_toBottomOf="@id/llWelcome">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HƯỚNG DẪN NHANH"
+                    android:textStyle="bold"
+                    android:textColor="#558B2F"
+                    android:textSize="12sp" />
+
+                <!-- Bước 1 -->
+                <CheckBox
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Hoàn thành bài học đầu tiên (Nhận 10 vàng)"
+                    android:checked="false"
+                    android:buttonTint="#8BC34A"/>
+
+                <!-- Bước 2 -->
+                <CheckBox
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mua hạt giống đầu tiên tại Cửa hàng"
+                    android:checked="false"
+                    android:buttonTint="#8BC34A"/>
+
+                <!-- Bước 3 -->
+                <CheckBox
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tưới nước cho vườn hoa tại Nông trại"
+                    android:checked="false"
+                    android:buttonTint="#8BC34A"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- 4. Nút Hành động nhanh -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStartLesson"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_margin="20dp"
+            android:text="BẮT ĐẦU HỌC NGAY"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#689F38"
+            app:layout_constraintTop_toBottomOf="@id/cvTutorial" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

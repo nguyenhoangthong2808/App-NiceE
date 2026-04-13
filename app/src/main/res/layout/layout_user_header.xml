@@ -1,0 +1,95 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <ProgressBar
+            android:id="@+id/pbExp"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="100dp"
+            android:layout_height="20dp"
+            android:progress="60"
+            android:progressDrawable="@drawable/progress_exp_background"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvExpValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1/9999"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/pbExp"
+            app:layout_constraintEnd_toEndOf="@id/pbExp"
+            app:layout_constraintStart_toStartOf="@id/pbExp"
+            app:layout_constraintTop_toTopOf="@id/pbExp" />
+        <TextView
+            android:id="@+id/tvLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lv.1"
+            android:textColor="#4CAF50"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="2dp"
+            app:layout_constraintBottom_toTopOf="@id/pbExp"
+            app:layout_constraintStart_toStartOf="@id/pbExp" />
+        <ImageView
+            android:id="@+id/ivStreak"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_streak_fire"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvStreakValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:text="15"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/ivStreak"
+            app:layout_constraintEnd_toStartOf="@id/ivStreak"
+            app:layout_constraintTop_toTopOf="@id/ivStreak" />
+
+        <TextView
+            android:id="@+id/tvGoldBalance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:text="1,250"
+            android:textColor="#FFD700"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tvStreakValue"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivGold"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="4dp"
+            android:src="@drawable/ic_gold_coin"
+            app:layout_constraintBottom_toBottomOf="@id/tvGoldBalance"
+            app:layout_constraintEnd_toStartOf="@id/tvGoldBalance"
+            app:layout_constraintTop_toTopOf="@id/tvGoldBalance" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
